@@ -480,3 +480,400 @@ a {
     padding: 15px;
   }
 }
+
+
+/* =========================
+   KELOLA BERITA ADMIN
+========================= */
+
+.berita-alert {
+    padding: 13px 16px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.berita-alert.success {
+    background: #e6f5ed;
+    color: #218453;
+}
+
+.berita-alert.error {
+    background: #fff0f0;
+    color: #bd4141;
+}
+
+.berita-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.berita-stat,
+.berita-panel {
+    background: #fff;
+    border: 1px solid #e5ecea;
+    border-radius: 8px;
+}
+
+.berita-stat {
+    padding: 19px;
+}
+
+.berita-stat span {
+    color: #87938f;
+    font-size: 12px;
+}
+
+.berita-stat h3 {
+    color: #087568;
+    font-size: 25px;
+    margin: 8px 0 0;
+}
+
+.berita-panel {
+    padding: 21px;
+    margin-bottom: 20px;
+}
+
+.berita-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.berita-panel-heading h3 {
+    color: #30443f;
+    font-size: 16px;
+    margin: 0;
+}
+
+.berita-cancel {
+    color: #b94d4d;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.berita-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.berita-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.berita-field.full {
+    grid-column: 1 / -1;
+}
+
+.berita-field label {
+    color: #344943;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.berita-field input,
+.berita-field textarea,
+.berita-field select,
+.berita-search input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #dce6e2;
+    border-radius: 5px;
+    outline: none;
+    color: #344943;
+    font-family: inherit;
+    font-size: 13px;
+    background: #fff;
+}
+
+.berita-field input:focus,
+.berita-field textarea:focus,
+.berita-field select:focus {
+    border-color: #087568;
+}
+
+.berita-field textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.berita-field small {
+    color: #929e99;
+    font-size: 11px;
+}
+
+.berita-preview {
+    width: 150px;
+    height: 100px;
+    margin-top: 8px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.berita-submit {
+    margin-top: 20px;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 5px;
+    background: #087568;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.berita-submit:hover {
+    background: #06434a;
+}
+
+.berita-search {
+    display: flex;
+    width: 250px;
+    gap: 5px;
+}
+
+.berita-search button {
+    width: 42px;
+    border: none;
+    border-radius: 5px;
+    background: #087568;
+    color: #fff;
+    cursor: pointer;
+}
+
+.berita-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.berita-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.berita-table th,
+.berita-table td {
+    padding: 13px 11px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f0;
+    font-size: 12px;
+}
+
+.berita-table th {
+    background: #f7faf9;
+    color: #75827d;
+    font-weight: 600;
+}
+
+.berita-table td {
+    color: #56645e;
+}
+
+.berita-table-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 280px;
+}
+
+.berita-table-title img,
+.berita-no-thumb {
+    width: 48px;
+    height: 42px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.berita-no-thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3f1;
+    color: #899994;
+}
+
+.berita-table-title strong {
+    color: #344943;
+    overflow-wrap: anywhere;
+}
+
+.berita-status {
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.berita-status.terbit {
+    background: #e6f5ed;
+    color: #218453;
+}
+
+.berita-status.draft {
+    background: #fff3df;
+    color: #bd8129;
+}
+
+.berita-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.berita-actions a,
+.berita-actions button {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.berita-actions .edit {
+    background: #eaf2fa;
+    color: #397bb9;
+}
+
+.berita-actions .delete {
+    background: #fff0f0;
+    color: #c34d4d;
+}
+
+.berita-empty {
+    text-align: center !important;
+    padding: 30px !important;
+    color: #929e99 !important;
+}
+
+
+/* ==============================
+   HALAMAN PROFIL INSTANSI
+============================== */
+
+.admin-content {
+    padding: 24px;
+}
+
+.admin-card {
+    background: #ffffff;
+    border: 1px solid #e5eeeb;
+    border-radius: 10px;
+    padding: 24px;
+    max-width: 1000px;
+}
+
+.admin-card-header {
+    margin-bottom: 25px;
+}
+
+.admin-card-header h2 {
+    font-size: 19px;
+    color: #06434A;
+    margin-bottom: 7px;
+}
+
+.admin-card-header p {
+    color: #71817d;
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #344b46;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dce7e3;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #344b46;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #087568;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.btn-primary {
+    background: #087568;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #06434A;
+}
+
+.alert-success {
+    margin: 20px 24px 0;
+    padding: 13px 16px;
+    background: #e9f7f1;
+    color: #087568;
+    border: 1px solid #c8eadb;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .admin-content {
+        padding: 15px;
+    }
+
+    .admin-card {
+        padding: 18px;
+    }
+}
+

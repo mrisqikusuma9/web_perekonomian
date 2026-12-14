@@ -688,3 +688,849 @@
     }
 }
 
+
+
+/* =========================
+   HALAMAN DAFTAR BERITA
+========================= */
+
+.public-news-page,
+.article-page {
+    background: #f5f8f7;
+    min-height: 70vh;
+    padding: 55px 20px;
+}
+
+.public-news-heading {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.public-news-heading > span {
+    color: #087568;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.public-news-heading h1 {
+    margin: 10px 0;
+    color: #263d38;
+    font-size: 32px;
+}
+
+.public-news-heading p {
+    color: #84918e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.public-news-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.public-news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.public-news-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5ecea;
+    border-radius: 8px;
+}
+
+.public-news-image {
+    height: 220px;
+    display: block;
+    overflow: hidden;
+    background: #eaf1ee;
+}
+
+.public-news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.public-news-image:hover img {
+    transform: scale(1.03);
+}
+
+.public-news-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    color: #899994;
+}
+
+.public-news-placeholder i {
+    font-size: 30px;
+}
+
+.public-news-content {
+    padding: 19px;
+}
+
+.public-news-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 13px;
+}
+
+.public-news-meta span {
+    color: #087568;
+    background: #e7f4f0;
+    border-radius: 4px;
+    padding: 5px 8px;
+    font-size: 10px;
+}
+
+.public-news-meta small {
+    color: #899994;
+    font-size: 10px;
+}
+
+.public-news-content h2 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+
+.public-news-content h2 a {
+    color: #30443f;
+    text-decoration: none;
+}
+
+.public-news-content p {
+    color: #84918e;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.public-news-link {
+    color: #087568;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.public-news-empty {
+    padding: 50px 15px;
+    text-align: center;
+    color: #899994;
+}
+
+.public-news-empty i {
+    font-size: 35px;
+}
+
+.public-news-empty h2 {
+    color: #344943;
+    font-size: 18px;
+}
+
+/* =========================
+   DETAIL BERITA
+========================= */
+
+.article-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.article-back {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: #087568;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.article-content {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid #e5ecea;
+    border-radius: 8px;
+}
+
+.article-category {
+    color: #087568;
+    background: #e7f4f0;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.article-heading h1 {
+    margin: 18px 0 13px;
+    color: #263d38;
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.article-meta {
+    color: #899994;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.article-image {
+    width: 100%;
+    max-height: 480px;
+    overflow: hidden;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+.article-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.article-summary {
+    color: #52645d;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.8;
+    padding: 15px 18px;
+    border-left: 3px solid #087568;
+    background: #f3f8f7;
+    margin-bottom: 25px;
+}
+
+.article-body {
+    color: #52615b;
+    font-size: 14px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 850px) {
+    .public-news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .public-news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .berita-stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .berita-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .berita-field.full {
+        grid-column: auto;
+    }
+
+    .berita-panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .berita-search {
+        width: 100%;
+    }
+
+    .article-content {
+        padding: 20px;
+    }
+
+    .article-heading h1 {
+        font-size: 23px;
+    }
+}
+
+
+
+/* =========================================
+   BERITA TERBARU - HALAMAN BERANDA
+========================================= */
+
+.home-news-section {
+    padding: 75px 0;
+    background: #f5f8f7;
+}
+
+.home-news-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* JUDUL SECTION */
+
+.home-news-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.home-news-label {
+    display: inline-block;
+    color: #087568;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+}
+
+.home-news-heading h2 {
+    color: #06434a;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.home-news-heading p {
+    color: #71807a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.home-news-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #087568;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.home-news-more:hover {
+    color: #06434a;
+}
+
+/* GRID BERITA */
+
+.home-news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 23px;
+}
+
+/* KARTU BERITA */
+
+.home-news-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5ecea;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.home-news-card:hover {
+    border-color: #c5ded5;
+    transform: translateY(-3px);
+}
+
+/* GAMBAR */
+
+.home-news-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #eaf1ee;
+}
+
+.home-news-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.home-news-card:hover .home-news-image img {
+    transform: scale(1.03);
+}
+
+/* KONTEN */
+
+.home-news-content {
+    padding: 20px;
+}
+
+.home-news-category {
+    display: inline-block;
+    color: #087568;
+    background: #e7f4f0;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.home-news-content h3 {
+    color: #30443f;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0 0 11px;
+}
+
+.home-news-content p {
+    color: #84918e;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.home-news-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #899994;
+    font-size: 11px;
+    margin-bottom: 17px;
+}
+
+.home-news-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #087568;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home-news-link:hover {
+    color: #06434a;
+}
+
+.empty-news {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 15px;
+    color: #899994;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .home-news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .home-news-section {
+        padding: 50px 0;
+    }
+
+    .home-news-container {
+        width: 92%;
+    }
+
+    .home-news-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .home-news-heading h2 {
+        font-size: 25px;
+    }
+
+    .home-news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-news-image {
+        height: 220px;
+    }
+}
+
+
+
+/* =========================================
+   HALAMAN PROFIL INSTANSI
+   BAGIAN PEREKONOMIAN BANYUWANGI
+========================================= */
+
+
+/* ================= HERO PROFIL ================= */
+
+.profile-hero {
+    background: linear-gradient(
+        135deg,
+        #06434A,
+        #087568
+    );
+    padding: 85px 20px;
+    color: #FFFFFF;
+}
+
+.profile-hero-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.profile-hero-container > span {
+    display: inline-block;
+    color: #43D99B;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.profile-hero-container h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    line-height: 1.3;
+}
+
+.profile-hero-container p {
+    font-size: 16px;
+    color: #E0F1ED;
+    margin: 0;
+}
+
+.profile-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    font-size: 13px;
+}
+
+.profile-breadcrumb a {
+    color: #43D99B;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.profile-breadcrumb a:hover {
+    color: #FFFFFF;
+}
+
+.profile-breadcrumb i {
+    font-size: 10px;
+    color: #A9D8CC;
+}
+
+.profile-breadcrumb span {
+    color: #FFFFFF;
+}
+
+
+/* ================= PROFIL INSTANSI ================= */
+
+.profile-main-section {
+    padding: 85px 20px;
+    background: #FFFFFF;
+}
+
+.profile-main-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.profile-main-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.profile-main-image img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.profile-main-content {
+    width: 100%;
+}
+
+.profile-main-content h2 {
+    font-size: 30px;
+    line-height: 1.4;
+    color: #06434A;
+    margin: 15px 0 20px;
+}
+
+.profile-main-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #596A68;
+    margin-bottom: 15px;
+}
+
+
+/* ================= TUGAS DAN FUNGSI ================= */
+
+.profile-duty-section {
+    padding: 80px 20px;
+    background: #F3F8F7;
+}
+
+.profile-duty-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.profile-duty-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.profile-duty-card {
+    background: #FFFFFF;
+    padding: 30px 24px;
+    border-radius: 9px;
+    border: 1px solid #E5EFEC;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-duty-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(6, 67, 74, 0.08);
+}
+
+.profile-duty-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #E5F5EF;
+    color: #087568;
+
+    border-radius: 9px;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.profile-duty-card h3 {
+    color: #06434A;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.profile-duty-card p {
+    color: #657572;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ================= PERAN INSTANSI ================= */
+
+.profile-role-section {
+    padding: 85px 20px;
+    background: #FFFFFF;
+}
+
+.profile-role-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.profile-role-content h2 {
+    font-size: 30px;
+    line-height: 1.4;
+    color: #06434A;
+    margin: 15px 0 20px;
+}
+
+.profile-role-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #596A68;
+    margin-bottom: 15px;
+}
+
+.profile-role-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.profile-role-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* ================= PENUTUP ================= */
+
+.profile-closing-section {
+    background: #F3F8F7;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.profile-closing-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.profile-closing-container > i {
+    font-size: 38px;
+    color: #087568;
+    margin-bottom: 18px;
+}
+
+.profile-closing-container h2 {
+    color: #06434A;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.profile-closing-container p {
+    color: #657572;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.profile-closing-container a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 25px;
+
+    background: #087568;
+    color: #FFFFFF;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background 0.2s;
+}
+
+.profile-closing-container a:hover {
+    background: #06434A;
+}
+
+
+/* ================= RESPONSIVE TABLET ================= */
+
+@media (max-width: 1000px) {
+
+    .profile-duty-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-main-container,
+    .profile-role-container {
+        gap: 30px;
+    }
+
+}
+
+
+/* ================= RESPONSIVE MOBILE ================= */
+
+@media (max-width: 650px) {
+
+    .profile-hero {
+        padding: 60px 20px;
+    }
+
+    .profile-hero-container h1 {
+        font-size: 29px;
+    }
+
+    .profile-hero-container p {
+        font-size: 14px;
+    }
+
+    .profile-main-section,
+    .profile-role-section {
+        padding: 55px 20px;
+    }
+
+    .profile-main-container,
+    .profile-role-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .profile-main-image img {
+        height: 260px;
+    }
+
+    .profile-role-image img {
+        height: 260px;
+    }
+
+    .profile-main-content h2,
+    .profile-role-content h2 {
+        font-size: 25px;
+    }
+
+    .profile-duty-section {
+        padding: 55px 20px;
+    }
+
+    .profile-duty-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 30px;
+    }
+
+    .profile-duty-card {
+        padding: 25px 22px;
+    }
+
+    .profile-closing-section {
+        padding: 55px 20px;
+    }
+
+    .profile-closing-container h2 {
+        font-size: 24px;
+    }
+
+}

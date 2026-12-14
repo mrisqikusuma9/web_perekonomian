@@ -5,7 +5,7 @@
     <div class="home-profile-container">
 
         <div class="home-profile-image">
-            <img src="assets/profil-instansi.jpg"
+            <img src="assets/profil-instansi.jfif"
                  alt="Kantor Pemerintah Kabupaten Banyuwangi">
         </div>
 

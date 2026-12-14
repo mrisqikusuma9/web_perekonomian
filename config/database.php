@@ -2,7 +2,7 @@
 <?php
 
 $host = "localhost";
-$dbname = "db_perekonomian";
+$dbname = "website_perekonomian";
 $username = "root";
 $password = "";
 
