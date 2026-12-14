@@ -1,0 +1,366 @@
+
+/* =========================================
+   BERITA TERBARU - HALAMAN BERANDA
+========================================= */
+
+.home-news-section {
+    width: 100%;
+    padding: 65px 0 75px;
+    background: #f5f8f7;
+}
+
+.home-news-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADING */
+
+.home-news-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.home-news-label {
+    display: inline-block;
+    color: #087568;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.home-news-heading h2 {
+    color: #06434a;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.home-news-heading p {
+    color: #687873;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.home-news-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #087568;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    padding-bottom: 4px;
+}
+
+.home-news-more:hover {
+    color: #06434a;
+}
+
+/* GRID BERITA */
+
+.home-news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* KARTU BERITA */
+
+.home-news-grid .news-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #e5ece9;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.home-news-grid .news-card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.home-news-grid .news-content {
+    padding: 20px;
+}
+
+.home-news-grid .news-category {
+    display: inline-block;
+    color: #087568;
+    background: #eaf4f1;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.home-news-grid .news-date {
+    color: #929c98;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.home-news-grid .news-content h2 {
+    color: #263b39;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+
+.home-news-grid .news-summary {
+    color: #71807a;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.home-news-grid .news-content a {
+    color: #087568;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.home-news-grid .news-content a:hover {
+    text-decoration: underline;
+}
+
+/* BERITA KOSONG */
+
+.home-news-grid .empty-news {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    color: #71807a;
+}
+
+/* FOOTER */
+
+.home-footer {
+    background: #06434a;
+    color: #dce9e5;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .home-news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .home-news-section {
+        padding: 45px 0;
+    }
+
+    .home-news-container {
+        width: 92%;
+    }
+
+    .home-news-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .home-news-heading h2 {
+        font-size: 25px;
+    }
+
+    .home-news-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .home-news-grid .news-card img {
+        height: 200px;
+    }
+}
+
+
+
+/* =========================================
+   HALAMAN DETAIL BERITA
+========================================= */
+
+.detail-news-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 45px auto 70px;
+}
+
+/* TOMBOL KEMBALI */
+
+.detail-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #087568;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: 0.2s;
+}
+
+.detail-back:hover {
+    color: #06434a;
+}
+
+/* KONTEN ARTIKEL */
+
+.detail-news-article {
+    background: #fff;
+    border: 1px solid #e8eeeb;
+    border-radius: 10px;
+    padding: 35px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+/* KATEGORI */
+
+.detail-category {
+    display: inline-block;
+    background: #e9f4f1;
+    color: #087568;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* JUDUL */
+
+.detail-title {
+    color: #06434a;
+    font-size: 32px;
+    line-height: 1.4;
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+/* INFORMASI BERITA */
+
+.detail-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #899590;
+    font-size: 13px;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf0ef;
+}
+
+.detail-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* GAMBAR UTAMA */
+
+.detail-image {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* ISI BERITA */
+
+.detail-content {
+    color: #465650;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* BERITA TIDAK DITEMUKAN */
+
+.detail-not-found {
+    background: #fff;
+    border: 1px solid #e8eeeb;
+    border-radius: 10px;
+    padding: 60px 20px;
+    text-align: center;
+    color: #687873;
+}
+
+.detail-not-found h2 {
+    color: #06434a;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+.detail-footer {
+    background: #06434a;
+    color: #dce9e5;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .detail-news-container {
+        width: 92%;
+        margin: 30px auto 50px;
+    }
+
+    .detail-news-article {
+        padding: 22px;
+    }
+
+    .detail-title {
+        font-size: 25px;
+    }
+
+    .detail-image {
+        max-height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .detail-news-article {
+        padding: 17px;
+    }
+
+    .detail-title {
+        font-size: 21px;
+    }
+
+    .detail-content {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .detail-meta {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
