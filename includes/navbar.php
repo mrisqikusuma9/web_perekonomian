@@ -41,12 +41,12 @@
                 Program & Kegiatan
             </a>
 
-            <a href="data.php" class="nav-link">
-                Data & Informasi
-            </a>
-
             <a href="berita.php" class="nav-link">
                 Berita
+            </a>
+
+            <a href="Kontak.php" class="nav-link">
+                Kontak
             </a>
         </nav>
 

@@ -1534,3 +1534,350 @@
     }
 
 }
+
+
+
+/* =================================
+   HALAMAN PROGRAM DAN KEGIATAN
+================================= */
+
+.program-container {
+    max-width: 1150px;
+    width: 90%;
+    margin: auto;
+}
+
+/* HERO */
+
+.program-hero {
+    background: linear-gradient(120deg, #06434A, #087568);
+    padding: 85px 0;
+    color: white;
+}
+
+.program-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #a8ead0;
+}
+
+.program-hero h1 {
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.program-hero p {
+    max-width: 650px;
+    line-height: 1.8;
+    color: #e0f1ed;
+    font-size: 15px;
+}
+
+
+/* HEADING */
+
+.program-section,
+.activity-section,
+.documentation-section {
+    padding: 75px 0;
+}
+
+.program-heading {
+    margin-bottom: 35px;
+}
+
+.program-heading span {
+    color: #087568;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.program-heading h2 {
+    color: #06434A;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.program-heading p {
+    color: #6b7b76;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+
+/* PROGRAM KERJA */
+
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.program-card {
+    background: white;
+    padding: 28px;
+    border: 1px solid #e3ece8;
+    border-radius: 10px;
+}
+
+.program-number {
+    color: #087568;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.program-card h3 {
+    color: #06434A;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.program-card p {
+    color: #64746f;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.program-note {
+    color: #84918c;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+
+/* KEGIATAN */
+
+.activity-section {
+    background: #f3f8f7;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.activity-card {
+    background: white;
+    border: 1px solid #e5eeeb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.activity-image {
+    height: 210px;
+    background: #eaf1ee;
+    overflow: hidden;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.activity-no-image {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #71817d;
+    font-size: 13px;
+}
+
+.activity-content {
+    padding: 22px;
+}
+
+.activity-date {
+    color: #087568;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.activity-content h3 {
+    color: #06434A;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.activity-content p {
+    color: #687873;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* DOKUMENTASI */
+
+.documentation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.documentation-card {
+    background: white;
+    border: 1px solid #e5eeeb;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.documentation-image {
+    height: 170px;
+    overflow: hidden;
+    background: #edf3f0;
+}
+
+.documentation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.documentation-content {
+    padding: 16px;
+}
+
+.documentation-content h3 {
+    color: #06434A;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.documentation-content p {
+    color: #687873;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.documentation-content span {
+    display: block;
+    color: #087568;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+
+/* DATA KOSONG */
+
+.activity-empty {
+    text-align: center;
+    padding: 45px 20px;
+    background: white;
+    border: 1px solid #e5eeeb;
+    border-radius: 10px;
+}
+
+.activity-empty h3 {
+    color: #06434A;
+    margin-bottom: 10px;
+}
+
+.activity-empty p {
+    color: #71817d;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .documentation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .program-hero {
+        padding: 60px 0;
+    }
+
+    .program-hero h1 {
+        font-size: 29px;
+    }
+
+    .program-grid,
+    .activity-grid,
+    .documentation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .program-section,
+    .activity-section,
+    .documentation-section {
+        padding: 50px 0;
+    }
+}
+
+/* Tempel di bagian paling bawah css/style.css */
+.pegawai-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin-bottom: 14px;
+}
+
+.kegiatan-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    margin-bottom: 14px;
+}
+
+/* Tempel di bagian paling bawah css/style.css */
+.berita-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.berita-card {
+    display: block;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #dbe7e5;
+    border-radius: 12px;
+    color: #17282b;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(6, 67, 74, 0.08);
+}
+.berita-card:hover h3 { color: #087568; }
+.berita-gambar { aspect-ratio: 16 / 9; background: #e4eeec; }
+.berita-gambar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.berita-isi { padding: 14px; text-align: left; }
+.berita-kategori {
+    display: inline-block;
+    padding: 3px 9px;
+    border: 1px solid #dbe7e5;
+    border-radius: 6px;
+    color: #087568;
+    font-size: 13px;
+}
+.berita-isi h3 {
+    margin: 10px 0 8px;
+    font-size: 16px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.berita-isi small { color: #6b7b7d; }
+
+@media (max-width: 992px) {
+    .berita-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 576px) {
+    .berita-grid { grid-template-columns: 1fr; }
+}
