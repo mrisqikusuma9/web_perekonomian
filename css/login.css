@@ -1,0 +1,147 @@
+
+/* =================================
+   LOGIN ADMIN
+================================= */
+
+.login-container {
+    min-height: 100vh;
+    background: #f3f8f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    padding: 38px 35px;
+    border-radius: 12px;
+    border: 1px solid #e8eeeb;
+    box-shadow: 0 8px 30px rgba(6, 67, 74, 0.08);
+}
+
+/* HEADER LOGIN */
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.login-header h2 {
+    color: #06434a;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.login-header p {
+    color: #687873;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* PESAN ERROR */
+
+.login-error {
+    background: #fff0f0;
+    color: #c0392b;
+    border: 1px solid #f3cccc;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* FORM LOGIN */
+
+.login-box .form-group {
+    margin-bottom: 20px;
+}
+
+.login-box .form-group label {
+    display: block;
+    color: #06434a;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-box .form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce6e2;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #344640;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.login-box .form-group input::placeholder {
+    color: #a0aaa6;
+}
+
+.login-box .form-group input:focus {
+    border-color: #087568;
+    box-shadow: 0 0 0 3px rgba(8, 117, 104, 0.10);
+}
+
+/* TOMBOL MASUK */
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background: #087568;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+    margin-top: 5px;
+}
+
+.login-button:hover {
+    background: #06434a;
+}
+
+/* FOOTER LOGIN */
+
+.login-footer {
+    text-align: center;
+    color: #899590;
+    font-size: 12px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0ef;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .login-container {
+        padding: 20px 15px;
+    }
+
+    .login-box {
+        padding: 30px 22px;
+    }
+
+    .login-header h2 {
+        font-size: 21px;
+    }
+
+}

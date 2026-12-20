@@ -26,11 +26,11 @@
 
             <h3>Navigasi</h3>
 
-            <a href="index.html">Beranda</a>
-            <a href="profil.html">Profil</a>
-            <a href="program.html">Program & Kegiatan</a>
-            <a href="data.html">Data & Informasi</a>
-            <a href="berita.html">Berita</a>
+            <a href="index.php">Beranda</a>
+            <a href="profil.php">Profil</a>
+            <a href="program.php">Program & Kegiatan</a>
+            <a href="data.php">Data & Informasi</a>
+            <a href="berita.php">Berita</a>
 
         </div>
 
@@ -46,7 +46,7 @@
                 Bagian Perekonomian
             </p>
 
-            <a href="kontak.html">
+            <a href="kontak.php">
                 Halaman Kontak
             </a>
 

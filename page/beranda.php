@@ -34,7 +34,7 @@
                     daerah.
                 </p>
 
-                <a href="profil.html" class="home-profile-button">
+                <a href="profil.php" class="home-profile-button">
                     Selengkapnya Tentang Kami
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -121,7 +121,7 @@
             </div>
 
             <div class="home-program-link">
-                <a href="program.html">
+                <a href="program.php">
                     Lihat Program & Kegiatan
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
@@ -173,7 +173,7 @@
             </div>
 
             <div class="home-documentation-link">
-                <a href="dokumentasi.html">
+                <a href="dokumentasi.php">
                     Lihat Semua Dokumentasi
                     <i class="fa-solid fa-arrow-right"></i>
                 </a>
