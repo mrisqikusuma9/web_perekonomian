@@ -24,7 +24,7 @@ function gambarCard($folder, $gambar, $judul) {
 // Berita: gambar, kategori, judul, tanggal. Seluruh card bisa diklik
 function cardBerita($b) {
     ?>
-    <a class="kartu" href="page/isi_berita.php?id=<?= (int) $b['id']; ?>">
+    <a class="kartu" href="detail-berita.php?id=<?= (int) $b['id']; ?>">
         <?php gambarCard('berita', $b['gambar'], $b['judul']); ?>
         <div class="kartu-isi">
             <span class="kartu-label"><?= htmlspecialchars($b['kategori'] ?? 'Informasi'); ?></span>

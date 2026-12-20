@@ -1,47 +1,112 @@
 
+<?php
+require_once __DIR__ . "/config/database.php";
+
+function e($value) {
+    return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+}
+
+$id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
+
+$berita = null;
+
+if ($id) {
+    $stmt = $pdo->prepare("
+        SELECT id, judul, kategori, ringkasan, isi, gambar, tanggal
+        FROM berita
+        WHERE id = :id AND status = 'publish'
+        LIMIT 1
+    ");
+
+    $stmt->execute(['id' => $id]);
+    $berita = $stmt->fetch();
+}
+
+if (!$berita) {
+    http_response_code(404);
+}
+?>
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detail Berita</title>
-  <link rel="stylesheet" href="css/berita.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        <?= $berita ? e($berita['judul']) : 'Berita Tidak Ditemukan' ?>
+    </title>
+
+    <link rel="stylesheet" href="css/berita.css">
 </head>
+
 <body>
-  <main class="news-container">
-    <a href="berita.html">← Kembali ke Berita</a>
-    <article id="detailBerita"></article>
-  </main>
 
-  <script src="js/data-berita.js"></script>
-  <script>
-    const id = new URLSearchParams(location.search).get("id");
-    const berita = ambilBerita().find(item => item.id === id);
-    const tempat = document.getElementById("detailBerita");
+<main class="detail-news-container">
 
-    if (!berita) {
-      tempat.textContent = "Berita tidak ditemukan.";
-    } else {
-      const gambar = document.createElement("img");
-      gambar.src = berita.gambar;
-      gambar.alt = "Gambar berita";
-      gambar.style.width = "100%";
-      gambar.style.maxHeight = "450px";
-      gambar.style.objectFit = "cover";
+    <!-- TOMBOL KEMBALI -->
+    <a href="berita.php" class="detail-back">
+        ← Kembali ke Berita
+    </a>
 
-      const kategori = document.createElement("p");
-      kategori.textContent = berita.kategori + " | " + berita.tanggal;
+    <?php if (!$berita): ?>
 
-      const judul = document.createElement("h1");
-      judul.textContent = berita.judul;
+        <!-- BERITA TIDAK DITEMUKAN -->
+        <div class="detail-not-found">
+            <h2>Berita Tidak Ditemukan</h2>
+            <p>Maaf, berita yang kamu cari tidak tersedia atau sudah tidak dipublikasikan.</p>
+        </div>
 
-      const isi = document.createElement("p");
-      isi.textContent = berita.isi;
-      isi.style.whiteSpace = "pre-line";
-      isi.style.lineHeight = "1.8";
+    <?php else: ?>
 
-      tempat.append(gambar, kategori, judul, isi);
-    }
-  </script>
+        <!-- DETAIL BERITA -->
+        <article class="detail-news-article">
+
+            <!-- KATEGORI -->
+            <span class="detail-category">
+                <?= e($berita['kategori']) ?>
+            </span>
+
+            <!-- JUDUL -->
+            <h1 class="detail-title">
+                <?= e($berita['judul']) ?>
+            </h1>
+
+            <!-- INFORMASI BERITA -->
+            <div class="detail-meta">
+                <span>
+                    <i class="fa-regular fa-calendar"></i>
+                    <?= date('d F Y', strtotime($berita['tanggal'])) ?>
+                </span>
+            </div>
+
+            <!-- GAMBAR UTAMA -->
+            <?php if (!empty($berita['gambar'])): ?>
+                <img
+                    src="<?= e($berita['gambar']) ?>"
+                    alt="<?= e($berita['judul']) ?>"
+                    class="detail-image"
+                >
+            <?php endif; ?>
+
+            <!-- ISI BERITA -->
+            <div class="detail-content">
+                <?= e($berita['isi']) ?>
+            </div>
+
+        </article>
+
+    <?php endif; ?>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="detail-footer">
+    <p>
+        &copy; <?= date('Y') ?> Bagian Perekonomian
+        Sekretariat Daerah Kabupaten Banyuwangi.
+    </p>
+</footer>
+
 </body>
 </html>
