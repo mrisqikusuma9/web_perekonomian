@@ -7,5 +7,8 @@
     <link rel="stylesheet" href="css/berita.css">
     <link rel="stylesheet" href="css/profil.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <?php if (!empty($page_css)): ?>
+    <link rel="stylesheet" href="<?= htmlspecialchars($page_css) ?>">
+<?php endif; ?>
     <title>Document</title>
 </head>
