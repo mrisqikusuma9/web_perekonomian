@@ -1,9 +1,12 @@
+<?php
+$current_page = basename($_SERVER['PHP_SELF'] ?? '');
+?>
 <!-- ================= NAVBAR ================= -->
 <header class="navbar">
     <div class="nav-container">
 
         <!-- LOGO DAN IDENTITAS -->
-        <a href="index.html" class="brand">
+        <a href="index.php" class="brand">
             <img src="assets/logo.png" alt="Logo Banyuwangi">
 
             <div class="brand-text">
@@ -28,24 +31,24 @@
 
         <!-- MENU NAVIGASI -->
         <nav class="nav-menu" id="navMenu">
-            <a href="index.php" class="nav-link active">
+            <a href="index.php" class="nav-link <?= $current_page === 'index.php' ? 'active' : '' ?>">
                 <i class="fa-solid fa-house"></i>
                 Beranda
             </a>
 
-            <a href="profil.php" class="nav-link">
+            <a href="profil.php" class="nav-link <?= $current_page === 'profil.php' ? 'active' : '' ?>">
                 Profil
             </a>
 
-            <a href="program.php" class="nav-link">
+            <a href="program.php" class="nav-link <?= $current_page === 'program.php' ? 'active' : '' ?>">
                 Program & Kegiatan
             </a>
 
-            <a href="berita.php" class="nav-link">
+            <a href="berita.php" class="nav-link <?= $current_page === 'berita.php' ? 'active' : '' ?>">
                 Berita
             </a>
 
-            <a href="Kontak.php" class="nav-link">
+            <a href="kontak.php" class="nav-link <?= $current_page === 'kontak.php' ? 'active' : '' ?>">
                 Kontak
             </a>
         </nav>
