@@ -332,7 +332,7 @@ $pegawai = [
         <div class="instansi-section-heading center">
 
             <span class="instansi-label">
-                SUMBER DAYA MANUSIA
+               
             </span>
 
             <h2>Struktur Organisasi</h2>
@@ -349,9 +349,7 @@ $pegawai = [
             <!-- KEPALA BAGIAN -->
             <article class="instansi-person-card instansi-leader">
 
-                <div class="instansi-person-icon">
-                    <i class="fa-solid fa-user-tie"></i>
-                </div>
+            
 
                 <span>PIMPINAN</span>
 
@@ -370,9 +368,6 @@ $pegawai = [
             <!-- KEPALA SUB BAGIAN -->
             <article class="instansi-person-card instansi-subleader">
 
-                <div class="instansi-person-icon">
-                    <i class="fa-solid fa-user"></i>
-                </div>
 
                 <span>PEJABAT SUBBAGIAN</span>
 
@@ -405,9 +400,7 @@ $pegawai = [
 
                     <article class="instansi-staff-card">
 
-                        <div class="instansi-staff-avatar">
-                            <i class="fa-solid fa-user"></i>
-                        </div>
+                       
 
                         <div>
 
