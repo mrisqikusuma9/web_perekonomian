@@ -133,9 +133,6 @@ $pegawai = [
 
         <div class="instansi-intro-card">
 
-            <div class="instansi-icon">
-                <i class="fa-solid fa-building-columns"></i>
-            </div>
 
             <h3>Gambaran Umum Instansi</h3>
 
@@ -168,10 +165,6 @@ $pegawai = [
                 <!-- VISI -->
                 <article class="instansi-vision-card">
 
-                    <div class="instansi-icon">
-                        <i class="fa-solid fa-eye"></i>
-                    </div>
-
                     <span>VISI</span>
 
                     <h3>Tujuan Bersama</h3>
@@ -185,9 +178,6 @@ $pegawai = [
                 <!-- MISI -->
                 <article class="instansi-mission-card">
 
-                    <div class="instansi-icon">
-                        <i class="fa-solid fa-bullseye"></i>
-                    </div>
 
                     <span>MISI</span>
 
@@ -231,9 +221,6 @@ $pegawai = [
         <!-- TUGAS POKOK -->
         <article class="instansi-main-duty">
 
-            <div class="instansi-icon">
-                <i class="fa-solid fa-clipboard-list"></i>
-            </div>
 
             <div>
 
@@ -259,10 +246,6 @@ $pegawai = [
                     <span class="instansi-number">
                         <?php echo str_pad($index + 1, 2, "0", STR_PAD_LEFT); ?>
                     </span>
-
-                    <div class="instansi-icon">
-                        <i class="fa-solid fa-check"></i>
-                    </div>
 
                     <p>
                         <?php echo eProfil($item); ?>

@@ -70,9 +70,6 @@
                 <!-- PROGRAM 1 -->
                 <article class="home-program-card">
 
-                    <div class="program-icon">
-                        <i class="fa-solid fa-chart-line"></i>
-                    </div>
 
                     <h3>Koordinasi Perekonomian</h3>
 
@@ -87,9 +84,6 @@
                 <!-- PROGRAM 2 -->
                 <article class="home-program-card">
 
-                    <div class="program-icon">
-                        <i class="fa-solid fa-handshake"></i>
-                    </div>
 
                     <h3>Koordinasi Antarinstansi</h3>
 
@@ -103,10 +97,6 @@
 
                 <!-- PROGRAM 3 -->
                 <article class="home-program-card">
-
-                    <div class="program-icon">
-                        <i class="fa-solid fa-chart-pie"></i>
-                    </div>
 
                     <h3>Data dan Informasi Ekonomi</h3>
 
