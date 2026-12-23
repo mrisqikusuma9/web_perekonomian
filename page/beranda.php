@@ -172,12 +172,6 @@
 
             </div>
 
-            <div class="home-documentation-link">
-                <a href="dokumentasi.php">
-                    Lihat Semua Dokumentasi
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
 
         </div>
 
